@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login e Cadastro</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container" id="container">
+        <!-- Cadastro -->
+        <div class="form-container sign-up-container">
+            <form>
+                <h1>Cadastro</h1>
+                <input type="email" placeholder="Email" />
+                <input type="text" placeholder="Usuário" />
+                <input type="password" placeholder="Senha" />
+                <a href="index3.html"><button type="button">Cadastrar</button></a>
+                <span class="switch-text" onclick="toggleForm()">Possui conta?</span>
+            </form>
+        </div>
+
+        <!-- Login -->
+        <div class="form-container sign-in-container">
+            <form>
+                <h1>Login</h1>
+                <input type="text" placeholder="Usuário/Email" />
+                <input type="password" placeholder="Senha" />
+                <a href="">Esqueceu sua senha?</a>
+                <a href="index3.html"><button type="button">Entrar</button></a>
+                <span class="switch-text" onclick="toggleForm()">Não possui conta?</span>
+            </form>
+        </div>
+
+        <!-- Tela de transição -->
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <!-- Conteúdo opcional -->
+                </div>
+                <div class="overlay-panel overlay-right">
+                    <!-- Conteúdo opcional -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleForm() {
+            const container = document.getElementById('container');
+            container.classList.toggle("right-panel-active");
+        }
+    </script>
+
+    <script src="CRUD.js"></script>
+
+</body>
+
+</html>
